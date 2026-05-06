@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quotes Listing</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Quote Gallery</p>
+        <h1>Discover inspiring quotes</h1>
+        <p class="subhead">Fetch the latest quotes from the public API and browse them in a clean reading layout.</p>
+      </div>
+      <button id="refreshBtn" class="btn">Refresh quotes</button>
+    </header>
+
+    <div id="status" class="status">Loading quotes…</div>
+    <main id="quotes" class="quote-grid" aria-live="polite"></main>
+  </div>
+
+  <script src="logic.js"></script>
+</body>
+</html>
